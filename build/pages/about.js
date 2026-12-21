@@ -172,7 +172,7 @@ ${ctaBand({
     out: 'about/news-press.html',
     title: 'News & Press',
     description:
-      'Television features, lectures and radio interviews with Premier Academy on college planning, test prep and summer programs.',
+      'Television features, news media and radio interviews with Premier Academy on college planning, test prep and summer programs.',
     body: (depth) => `
 ${pageHero({
   title: cNews.hero.title,

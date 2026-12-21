@@ -14,8 +14,6 @@ const cStudyAbroad = require('../../content/pages/service-study-abroad.json');
 const studyAbroadFaq = require('../../content/study-abroad-faq.json').items;
 const cSummerWinter = require('../../content/pages/service-summer-winter.json');
 const cHomework = require('../../content/pages/service-homework.json');
-const cPayment = require('../../content/pages/service-payment.json');
-const paymentMethods = require('../../content/payment-methods.json').items;
 
 const crumbServices = { label: 'Other Services' };
 
@@ -107,7 +105,7 @@ ${ctaBand({
     out: 'services/advance-placement-ap.html',
     title: 'Advance Placement (AP)',
     description:
-      'An official College Board testing center offering preparation in 18 AP subjects, one-on-one or in small classes, online and in person.',
+      `AP exam preparation in ${apSubjects.length} subjects, one-on-one or in small classes, online and in person. Most of our students score 4s and 5s.`,
     body: (depth) => `
 ${pageHero({
   title: cAp.hero.title,
@@ -119,7 +117,7 @@ ${pageHero({
 ${section({
   tone: 'white',
   narrow: true,
-  body: `<div class="grid grid--3">
+  body: `<div class="grid grid--${cAp.features.length >= 3 ? 3 : cAp.features.length}">
     ${cAp.features.map((f) => `<article class="card"><div class="card__body">
       <h3 class="card__title">${f.title}</h3>
       <p class="card__text">${f.text}</p>
@@ -288,47 +286,8 @@ ${pageHero({
 
 ${ctaBand({
   title: cHomework.cta.title,
-  text: `We are open Monday to Friday 10 AM to 7 PM and Saturday 10 AM to 5 PM. Call ${site.phone}.`,
+  text: `We are open Monday to Friday, 11 AM to 7 PM. Call ${site.phone}.`,
   buttonLabel: cHomework.cta.buttonLabel,
-  depth,
-})}
-`,
-  },
-
-  {
-    url: '/services/payment-options.html',
-    out: 'services/payment-options.html',
-    title: 'Payment Options',
-    description:
-      'Premier Academy accepts credit cards, debit cards, PayPal, Venmo and wire transfer.',
-    body: (depth) => `
-${pageHero({
-  title: cPayment.hero.title,
-  lead: cPayment.hero.lead,
-  crumbs: [crumbServices, { label: 'Payment Options' }],
-  depth,
-})}
-
-${section({
-  tone: 'white',
-  narrow: true,
-  body: `<div class="grid grid--3 payments">
-    ${paymentMethods
-      .map(
-        (m) => `<article class="card"><div class="card__body">
-      <h3 class="card__title">${m.title}</h3>
-      <p class="card__text">${m.text}</p>
-    </div></article>`
-      )
-      .join('\n    ')}
-  </div>
-  <p class="note center">For invoicing details, PayPal and Venmo handles, or wire instructions, contact the front desk at <a href="${site.phoneHref}">${site.phone}</a> or <a href="mailto:${site.email}">${site.email}</a>.</p>`,
-})}
-
-${ctaBand({
-  title: cPayment.cta.title,
-  text: cPayment.cta.text,
-  buttonLabel: cPayment.cta.buttonLabel,
   depth,
 })}
 `,

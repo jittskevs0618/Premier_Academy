@@ -165,7 +165,9 @@ function newsletter({
     <form class="newsletter__form" action="${site.newsletterEndpoint}" method="POST" data-form="newsletter" novalidate>
       <label class="sr-only" for="newsletter-email">Email address</label>
       <input class="input" id="newsletter-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New newsletter subscriber from the Premier Academy website">
+      <input type="hidden" name="_template" value="table">
       <button class="btn btn--accent" type="submit">Subscribe</button>
       <p class="form__status" role="status" aria-live="polite"></p>
     </form>

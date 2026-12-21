@@ -160,7 +160,10 @@ ${pageHero({
           </div>
 
           <!-- Honeypot: replaces the WordPress CAPTCHA. Bots fill it, people never see it. -->
-          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <!-- FormSubmit settings: email subject line and layout. -->
+          <input type="hidden" name="_subject" value="New message from the Premier Academy website">
+          <input type="hidden" name="_template" value="table">
 
           <button class="btn btn--accent btn--lg" type="submit">Send Message</button>
           <p class="form__status" role="status" aria-live="polite"></p>
