@@ -34,8 +34,10 @@ const redirects = [
   ['/esl-eld-toefl/', '/private-tutoring/'],
   ['/summer-winter-programs/', '/services/summer-winter-programs.html'],
   ['/homework-assistance/', '/services/homework-assistance.html'],
-  ['/payment-options/', '/services/payment-options.html'],
-  ['/contact-us/payment-options/', '/services/payment-options.html'],
+  // The Payment Options page was retired; payment questions go to the front desk.
+  ['/payment-options/', '/contact/'],
+  ['/contact-us/payment-options/', '/contact/'],
+  ['/services/payment-options.html', '/contact/'],
 
   ['/our-partners/', '/partners/'],
   ['/contact-us/', '/contact/'],

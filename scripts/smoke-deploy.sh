@@ -69,7 +69,7 @@ PAGE_PATHS="/ /about/ /about/message-from-director.html /about/testimonials.html
   /college-counseling/transfer.html /services/sat-act.html \
   /services/advance-placement-ap.html /services/study-abroad.html \
   /services/summer-winter-programs.html /services/homework-assistance.html \
-  /services/payment-options.html /partners/ /contact/ \
+  /partners/ /contact/ \
   /privacy-policy.html /terms-conditions.html"
 
 echo "== pages (English) =="
@@ -108,7 +108,7 @@ done <<'PAIRS'
 /study-abroad-usa/:/services/study-abroad.html
 /summer-winter-programs/:/services/summer-winter-programs.html
 /homework-assistance/:/services/homework-assistance.html
-/payment-options/:/services/payment-options.html
+/payment-options/:/contact/
 /our-partners/:/partners/
 /contact-us/:/contact/
 /privacy-policy/:/privacy-policy.html

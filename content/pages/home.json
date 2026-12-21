@@ -2,19 +2,7 @@
   "whatWeDo": {
     "eyebrow": "What We Do",
     "title": "Programs built around each student",
-    "lead": "Six core services, delivered one-on-one or in small groups, online and at our San Gabriel campus."
-  },
-  "homework": {
-    "eyebrow": "After School Homework Assistance",
-    "title": "Help every school day, August through mid-June",
-    "body": "Our after school program runs in parallel with the school year so students never fall behind. Sessions are one-on-one, available Monday through Friday, and can be taken in person or online.",
-    "ticks": [
-      "Runs August through mid-June alongside the school calendar",
-      "One-on-one attention, in person or online",
-      "Monday through Friday availability"
-    ],
-    "image": "/assets/images/services/homework.jpg",
-    "imageAlt": "Students working through homework with an instructor"
+    "lead": "Five core services, delivered one-on-one or in small groups, online and at our San Gabriel campus."
   },
   "testimonials": {
     "eyebrow": "Testimonials",

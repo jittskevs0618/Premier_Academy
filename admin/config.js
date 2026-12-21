@@ -74,7 +74,7 @@ window.CMS_CONFIG = {
             },
             { label: 'Logo (header)', name: 'logo', widget: 'image', media_folder: '/assets/images', public_folder: '/assets/images' },
             { label: 'Logo (footer, light version)', name: 'logoFooter', widget: 'image', media_folder: '/assets/images', public_folder: '/assets/images' },
-            { label: 'Contact Form Endpoint (Formspree/Web3Forms URL)', name: 'formEndpoint', widget: 'string' },
+            { label: 'Contact Form Endpoint (FormSubmit URL — emails go to the address at the end)', name: 'formEndpoint', widget: 'string' },
             { label: 'Newsletter Form Endpoint', name: 'newsletterEndpoint', widget: 'string' },
             { label: 'SMS Consent Checkbox Text', name: 'smsConsent', widget: 'text' },
             { label: 'SMS Compliance Disclosure', name: 'smsDisclosure', widget: 'text' },
@@ -117,17 +117,6 @@ window.CMS_CONFIG = {
                 { label: 'Eyebrow', name: 'eyebrow', widget: 'string' },
                 { label: 'Title', name: 'title', widget: 'string' },
                 { label: 'Lead Text', name: 'lead', widget: 'text' },
-              ],
-            },
-            {
-              label: '"Homework Assistance" Section', name: 'homework', widget: 'object',
-              fields: [
-                { label: 'Eyebrow', name: 'eyebrow', widget: 'string' },
-                { label: 'Title', name: 'title', widget: 'string' },
-                { label: 'Body Text', name: 'body', widget: 'text' },
-                { label: 'Checklist Items', name: 'ticks', widget: 'list', field: { label: 'Item', name: 'item', widget: 'string' } },
-                { label: 'Image', name: 'image', widget: 'image', media_folder: '/assets/images/services', public_folder: '/assets/images/services' },
-                { label: 'Image Alt Text', name: 'imageAlt', widget: 'string' },
               ],
             },
             {
@@ -599,33 +588,6 @@ window.CMS_CONFIG = {
             { label: 'Call to Action', name: 'cta', widget: 'object', fields: [
               { label: 'Title', name: 'title', widget: 'string' },
               { label: 'Button Text', name: 'buttonLabel', widget: 'string' },
-            ] },
-          ],
-        },
-        {
-          name: 'payment_options',
-          label: 'Payment Options',
-          file: 'content/pages/service-payment.json',
-          fields: [
-            { label: 'Page Heading', name: 'hero', widget: 'object', fields: [
-              { label: 'Title', name: 'title', widget: 'string' },
-              { label: 'Lead Text', name: 'lead', widget: 'text' },
-            ] },
-            { label: 'Call to Action', name: 'cta', widget: 'object', fields: [
-              { label: 'Title', name: 'title', widget: 'string' },
-              { label: 'Text', name: 'text', widget: 'text' },
-              { label: 'Button Text', name: 'buttonLabel', widget: 'string' },
-            ] },
-          ],
-        },
-        {
-          name: 'payment_methods_data',
-          label: 'Payment Methods List',
-          file: 'content/payment-methods.json',
-          fields: [
-            { label: 'Methods', name: 'items', widget: 'list', fields: [
-              { label: 'Title', name: 'title', widget: 'string' },
-              { label: 'Text', name: 'text', widget: 'text' },
             ] },
           ],
         },

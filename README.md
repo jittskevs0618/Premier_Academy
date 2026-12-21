@@ -12,7 +12,7 @@ premier-academy.com and its WordPress REST API.
 ## Quick start
 
 ```bash
-npm run build     # generate the 25 pages + sitemap + redirects
+npm run build     # generate the 24 pages + sitemap + redirects
 npm run serve     # http://localhost:3000
 npm run check     # every internal link resolves, no WordPress URLs left
 npm run test      # headless-Chrome functional + responsive tests
@@ -130,13 +130,20 @@ only where the words and images live.
 
 ## Before launch — what still needs you
 
-### 1. Form endpoints
+### 1. Forms — one-time activation
 
-`content/site.json` has `formEndpoint` and `newsletterEndpoint` set to `YOUR_FORM_ID`
-placeholders — editable via `/admin/` → Site Settings, or by hand. Until you replace them,
-submitting shows an explanatory error rather than silently failing. Sign up with
-Formspree, Web3Forms or Netlify Forms, paste the real URLs in. A honeypot field
-(`_gotcha`) replaces the old CAPTCHA on both forms.
+Both the contact form and the newsletter "Subscribe" box send their submissions by email
+to **info@premier-academy.com**, through [FormSubmit](https://formsubmit.co) (free, no
+account). The endpoint is set in `content/site.json` (`formEndpoint`,
+`newsletterEndpoint`), editable via `/admin/` → Site Settings.
+
+**The very first submission does not arrive.** FormSubmit instead emails an
+"Activate Form" link to info@premier-academy.com. Someone with that inbox must click it
+once; every submission after that is delivered. After activating, FormSubmit also offers
+a random alias you can use in place of the address in the endpoint URL, if you'd rather
+the address not appear in the page source (it is already shown on the Contact page).
+
+A honeypot field (`_honey`) replaces the old CAPTCHA on both forms.
 
 ### 2. The Chinese site — built
 
@@ -193,14 +200,14 @@ live but its content is stale (2016 SAT dates) and it redirects to the SAT/ACT p
 
 ## What is built
 
-50 pages — 25 in English at the repo root, 25 in Chinese under `/zh/` — matching the
+48 pages — 24 in English at the repo root, 24 in Chinese under `/zh/` — matching the
 live navigation exactly:
 
 - Home, with a 3-slide hero carousel (CSS + vanilla JS, no Slider Revolution)
 - About: overview, Director's message, testimonials, honor roll, news/press, gallery,
   teachers, job opportunities
 - Private Tutoring, College Counseling (programs, success stories, top colleges, transfer)
-- Services: SAT/ACT, AP, Study Abroad, Summer/Winter, Homework Assistance, Payment Options
+- Services: SAT/ACT, AP, Study Abroad, Summer/Winter, Homework Assistance
 - Partners, Contact (form + map), Privacy Policy, Terms & Conditions, 404
 
 Plus `sitemap.xml`, `robots.txt`, `_redirects`, `vercel.json` and
@@ -239,7 +246,7 @@ verified locally — run `npm run smoke -- <url>` after any deploy that touches
 
 ### Launch checklist
 
-- [ ] Form endpoints set in `build/site.js`, and a test submission received
+- [ ] Forms activated (click FormSubmit's link sent to info@premier-academy.com), and a test submission received
 - [ ] Chinese translation reviewed by a fluent speaker (see "The Chinese site" above)
 - [ ] `npm run check` and `npm run test` green
 - [ ] `npm run smoke -- https://premier-academy.com` green after DNS cutover
@@ -265,7 +272,7 @@ The harnesses in `scripts/` are ordinary HTML pages — open them in a real brow
 a running server to debug interactively:
 
 - `scripts/fn-test.html` — 44 assertions across nav, slider, forms, lightbox, accordion
-- `scripts/overflow-test.html` — horizontal overflow, 25 pages × 7 widths
+- `scripts/overflow-test.html` — horizontal overflow, 24 pages × 7 widths
 - `scripts/preview.html` — mobile/tablet viewports side by side in exact-width iframes
 
 `overflow-test.html` is worth re-running after any CSS change; it catches the grid-track

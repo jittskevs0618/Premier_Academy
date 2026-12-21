@@ -1,6 +1,6 @@
 {
-  "generated": "2026-09-22",
-  "count": 779,
+  "generated": "2026-12-21",
+  "count": 746,
   "strings": [
     {
       "text": "Test Prep, College Counseling & Private Tutoring in San Gabriel – Premier Academy",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "text": "Mon–Fri 10AM–7PM · Sat 10AM–5PM",
+      "text": "Mon–Fri 11AM–7PM",
       "pages": [
         "index.html",
         "404.html",
@@ -225,14 +225,6 @@
       ]
     },
     {
-      "text": "Payment Options",
-      "pages": [
-        "index.html",
-        "404.html",
-        "about/faculty/job-opportunities.html"
-      ]
-    },
-    {
       "text": "Partners",
       "pages": [
         "index.html",
@@ -299,30 +291,6 @@
       ]
     },
     {
-      "text": "After School Homework Assistance",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Support every school day, August through mid-June",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "One-on-one help Monday through Friday, in person at our San Gabriel campus or online from home.",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "See the Program",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
       "text": "What We Do",
       "pages": [
         "index.html"
@@ -335,7 +303,7 @@
       ]
     },
     {
-      "text": "Six core services, delivered one-on-one or in small groups, online and at our San Gabriel campus.",
+      "text": "Five core services, delivered one-on-one or in small groups, online and at our San Gabriel campus.",
       "pages": [
         "index.html"
       ]
@@ -373,13 +341,7 @@
       ]
     },
     {
-      "text": "An official College Board testing center. The majority of our students score 5s and 4s on their AP exams.",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Year-round homework help running August through mid-June, Monday through Friday, in person or online.",
+      "text": "Our experienced AP teachers help the majority of our students score 5s and 4s on their AP exams.",
       "pages": [
         "index.html"
       ]
@@ -412,37 +374,6 @@
       "text": "Top universities our students attend",
       "pages": [
         "index.html"
-      ]
-    },
-    {
-      "text": "Help every school day, August through mid-June",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Our after school program runs in parallel with the school year so students never fall behind. Sessions are one-on-one, available Monday through Friday, and can be taken in person or online.",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Runs August through mid-June alongside the school calendar",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "One-on-one attention, in person or online",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Monday through Friday availability",
-      "pages": [
-        "index.html",
-        "services/homework-assistance.html"
       ]
     },
     {
@@ -667,12 +598,6 @@
       ]
     },
     {
-      "text": "Students working through homework with an instructor",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
       "text": "Premier Academy WeChat QR code",
       "pages": [
         "index.html",
@@ -775,19 +700,13 @@
       ]
     },
     {
-      "text": "Slide 1 of 3",
+      "text": "Slide 1 of 2",
       "pages": [
         "index.html"
       ]
     },
     {
-      "text": "Slide 2 of 3",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Slide 3 of 3",
+      "text": "Slide 2 of 2",
       "pages": [
         "index.html"
       ]
@@ -818,12 +737,6 @@
     },
     {
       "text": "Go to slide 2",
-      "pages": [
-        "index.html"
-      ]
-    },
-    {
-      "text": "Go to slide 3",
       "pages": [
         "index.html"
       ]
@@ -2001,7 +1914,7 @@
       ]
     },
     {
-      "text": "Television features, seminars and radio interviews with the Premier Academy team.",
+      "text": "Television features, news media and radio interviews with the Premier Academy team.",
       "pages": [
         "about/news-press.html"
       ]
@@ -2013,7 +1926,7 @@
       ]
     },
     {
-      "text": "Features, commercials and lectures",
+      "text": "Features, commercials and news media",
       "pages": [
         "about/news-press.html"
       ]
@@ -2061,7 +1974,7 @@
       ]
     },
     {
-      "text": "Television features, lectures and radio interviews with Premier Academy on college planning, test prep and summer programs.",
+      "text": "Television features, news media and radio interviews with Premier Academy on college planning, test prep and summer programs.",
       "pages": [
         "about/news-press.html"
       ]
@@ -2166,6 +2079,18 @@
       "text": "Parents on tutoring, test preparation and college counseling at Premier Academy in San Gabriel, California.",
       "pages": [
         "about/testimonials.html"
+      ]
+    },
+    {
+      "text": "Premier Academy — Content Editor",
+      "pages": [
+        "admin/index.html"
+      ]
+    },
+    {
+      "text": "Loading the editor…",
+      "pages": [
+        "admin/index.html"
       ]
     },
     {
@@ -2549,7 +2474,7 @@
       ]
     },
     {
-      "text": "The universities we help students prepare for, and the ones they go on to attend.",
+      "text": "Helping students get into the schools of their dreams.",
       "pages": [
         "college-counseling/top-colleges.html"
       ]
@@ -2933,7 +2858,7 @@
       ]
     },
     {
-      "text": "Premier Academy Arcadia Campus",
+      "text": "Premier Academy San Gabriel Campus",
       "pages": [
         "contact/index.html"
       ]
@@ -2963,19 +2888,7 @@
       ]
     },
     {
-      "text": "Monday – Friday: 10:00 AM – 7:00 PM",
-      "pages": [
-        "contact/index.html"
-      ]
-    },
-    {
-      "text": "Saturday: 10:00 AM – 5:00 PM",
-      "pages": [
-        "contact/index.html"
-      ]
-    },
-    {
-      "text": "Sunday: Closed",
+      "text": "Monday – Friday: 11:00 AM – 7:00 PM",
       "pages": [
         "contact/index.html"
       ]
@@ -3864,19 +3777,7 @@
       ]
     },
     {
-      "text": "An official College Board testing center — the majority of our students score 5s and 4s on their AP exams.",
-      "pages": [
-        "services/advance-placement-ap.html"
-      ]
-    },
-    {
-      "text": "Official testing center",
-      "pages": [
-        "services/advance-placement-ap.html"
-      ]
-    },
-    {
-      "text": "Premier Academy is an official College Board testing center, so students prepare and test in a familiar place.",
+      "text": "The majority of our students score 4s and 5s on their AP exams.",
       "pages": [
         "services/advance-placement-ap.html"
       ]
@@ -3894,13 +3795,7 @@
       ]
     },
     {
-      "text": "Proven results",
-      "pages": [
-        "services/advance-placement-ap.html"
-      ]
-    },
-    {
-      "text": "The majority of our students score 5s and 4s on their AP exams.",
+      "text": "Results that speak for themselves",
       "pages": [
         "services/advance-placement-ap.html"
       ]
@@ -4014,13 +3909,13 @@
       ]
     },
     {
-      "text": "We will map which exams to take, and when, against your college list.",
+      "text": "Based on your target colleges, your college list and your academic record, we help you plan which AP exams to take and when, so you are fully prepared for college applications.",
       "pages": [
         "services/advance-placement-ap.html"
       ]
     },
     {
-      "text": "An official College Board testing center offering preparation in 18 AP subjects, one-on-one or in small classes, online and in person.",
+      "text": "AP exam preparation in 18 subjects, one-on-one or in small classes, online and in person. Most of our students score 4s and 5s.",
       "pages": [
         "services/advance-placement-ap.html"
       ]
@@ -4062,6 +3957,12 @@
       ]
     },
     {
+      "text": "Monday through Friday availability",
+      "pages": [
+        "services/homework-assistance.html"
+      ]
+    },
+    {
       "text": "Enroll your student",
       "pages": [
         "services/homework-assistance.html"
@@ -4074,7 +3975,7 @@
       ]
     },
     {
-      "text": "We are open Monday to Friday 10 AM to 7 PM and Saturday 10 AM to 5 PM. Call (626) 765-3519.",
+      "text": "We are open Monday to Friday, 11 AM to 7 PM. Call (626) 765-3519.",
       "pages": [
         "services/homework-assistance.html"
       ]
@@ -4089,115 +3990,6 @@
       "text": "After school homework assistance running August through mid-June, Monday through Friday, one-on-one in person or online.",
       "pages": [
         "services/homework-assistance.html"
-      ]
-    },
-    {
-      "text": "Payment Options – Premier Academy",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Our customers’ convenience is always our top priority.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Credit cards",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "All major credit cards accepted in person and over the phone.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Debit cards",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Debit payments accepted at the front desk.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "PayPal",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Send payment to our PayPal account for online convenience.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Venmo",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Quick mobile payment for recurring session fees.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Wire transfer",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Available for international families and program groups.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "For invoicing details, PayPal and Venmo handles, or wire instructions, contact the front desk at",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "or",
-      "pages": [
-        "services/payment-options.html",
-        "terms-conditions.html"
-      ]
-    },
-    {
-      "text": "Need an invoice or a payment plan?",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "The front desk can set up billing that works for your family.",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Contact the Front Desk",
-      "pages": [
-        "services/payment-options.html"
-      ]
-    },
-    {
-      "text": "Premier Academy accepts credit cards, debit cards, PayPal, Venmo and wire transfer.",
-      "pages": [
-        "services/payment-options.html"
       ]
     },
     {
@@ -4219,7 +4011,7 @@
       ]
     },
     {
-      "text": "Online sessions are prioritized so students can work from home on a schedule that fits around school; small group options are available for students who prefer to prepare alongside classmates.",
+      "text": "We offer flexible one-on-one tutoring, online or in person. Students choose the format and times that fit their school schedule, so they make steady progress toward their goals while keeping up with schoolwork.",
       "pages": [
         "services/sat-act.html"
       ]
@@ -4820,6 +4612,12 @@
     },
     {
       "text": "Questions about these terms:",
+      "pages": [
+        "terms-conditions.html"
+      ]
+    },
+    {
+      "text": "or",
       "pages": [
         "terms-conditions.html"
       ]

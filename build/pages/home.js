@@ -83,25 +83,6 @@ ${section({
   body: cardGrid(services, depth) + stats(),
 })}
 
-<section class="section section--alt">
-  <div class="container">
-    <div class="split">
-      <div class="split__media">
-        <img class="rounded" src="${rel(content.homework.image, depth)}" alt="${content.homework.imageAlt}" width="640" height="460" loading="lazy">
-      </div>
-      <div class="split__body">
-        <p class="eyebrow">${content.homework.eyebrow}</p>
-        <h2 class="section__title">${content.homework.title}</h2>
-        <p>${content.homework.body}</p>
-        <ul class="ticks">
-          ${content.homework.ticks.map((t) => `<li>${icons.check({ size: 16 })}<span>${t}</span></li>`).join('\n          ')}
-        </ul>
-        <a class="btn btn--primary" href="${rel('/services/homework-assistance.html', depth)}">Learn More ${icons.arrow({ size: 16 })}</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 ${ctaBand({ depth })}
 
 ${section({

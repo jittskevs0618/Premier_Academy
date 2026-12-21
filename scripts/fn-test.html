@@ -61,8 +61,9 @@ const click = (el) => el.dispatchEvent(new MouseEvent('click', { bubbles: true, 
   ok(slides[0].getAttribute('aria-hidden') === 'true', 'slider: inactive slide aria-hidden');
   click(d.querySelector('.slider__arrow--prev'));
   ok(slides[0].classList.contains('is-active'), 'slider: prev goes back');
-  click(d.querySelectorAll('.slider__dot')[2]);
-  ok(slides[2].classList.contains('is-active'), 'slider: dot jumps to slide');
+  const dots = d.querySelectorAll('.slider__dot');
+  click(dots[dots.length - 1]);
+  ok(slides[slides.length - 1].classList.contains('is-active'), 'slider: dot jumps to slide');
   click(d.querySelector('.slider__arrow--next'));
   ok(slides[0].classList.contains('is-active'), 'slider: wraps past the last slide');
 
@@ -72,10 +73,15 @@ const click = (el) => el.dispatchEvent(new MouseEvent('click', { bubbles: true, 
   form.querySelector('input[type=email]').value = 'not-an-email';
   form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
   ok(status.classList.contains('is-error'), 'newsletter: rejects a malformed address');
+  // Stub the network so the test never sends a real email through FormSubmit.
+  const win = d.defaultView, realFetch = win.fetch, sent = [];
+  win.fetch = (url, opts) => { sent.push([url, opts]); return new Promise(() => {}); };
   form.querySelector('input[type=email]').value = 'parent@example.com';
   form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-  ok(/not configured/i.test(status.textContent), 'newsletter: flags the unconfigured endpoint');
-  ok(!!form.querySelector('input[name="_gotcha"]'), 'newsletter: honeypot present');
+  win.fetch = realFetch;
+  ok(sent.length === 1 && /formsubmit\.co\/ajax\/info@premier-academy\.com$/.test(sent[0][0]), 'newsletter: posts to info@premier-academy.com');
+  ok(sent.length === 1 && JSON.parse(sent[0][1].body).email === 'parent@example.com', 'newsletter: sends the address');
+  ok(!!form.querySelector('input[name="_honey"]'), 'newsletter: honeypot present');
 
   step('Contact form validation');
   f = await load('/contact/', 1280); d = f.contentDocument;
@@ -96,8 +102,13 @@ const click = (el) => el.dispatchEvent(new MouseEvent('click', { bubbles: true, 
   ok(d.getElementById('name').getAttribute('aria-invalid') === null, 'contact: valid name cleared');
 
   d.getElementById('email').value = 'wei@example.com';
+  const cwin = d.defaultView, cRealFetch = cwin.fetch, cSent = [];
+  cwin.fetch = (url, opts) => { cSent.push([url, opts]); return new Promise(() => {}); };
   form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-  ok(/not configured/i.test(status.textContent), 'contact: valid input reaches the endpoint check');
+  cwin.fetch = cRealFetch;
+  const cBody = cSent.length === 1 ? JSON.parse(cSent[0][1].body) : {};
+  ok(cSent.length === 1 && /formsubmit\.co\/ajax\/info@premier-academy\.com$/.test(cSent[0][0]), 'contact: valid input posts to info@premier-academy.com');
+  ok(cBody.email === 'wei@example.com' && cBody.message === 'Please call me about SAT prep.' && !!cBody._subject, 'contact: sends the message with a subject line');
   ok(!!d.getElementById('sms-consent'), 'contact: SMS consent checkbox present');
   ok(!!d.querySelector('.map iframe'), 'contact: map embed present');
 

@@ -265,6 +265,30 @@
   /* ----------------------------------------------------------------- Forms */
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
+  // Status and validation messages, in the page's language.
+  var ZH = /^zh/i.test(document.documentElement.lang || '');
+  var MSG = ZH ? {
+    required: function (label) { return label + '为必填项。'; },
+    email: '请输入有效的电子邮箱地址。',
+    phone: '请输入有效的电话号码。',
+    fixFields: '请修正标红的栏位。',
+    notConfigured: '表单尚未设置，请直接致电 (626) 765-3519 或发送邮件至 info@premier-academy.com。',
+    sending: '发送中…',
+    subscribed: '感谢订阅！',
+    sent: '感谢您的留言，我们已收到，会尽快与您联系。',
+    failed: '发送失败，请致电 (626) 765-3519 或发送邮件至 info@premier-academy.com。',
+  } : {
+    required: function (label) { return label + ' is required.'; },
+    email: 'Enter a valid email address.',
+    phone: 'Enter a valid phone number.',
+    fixFields: 'Please correct the highlighted fields.',
+    notConfigured: 'This form is not set up yet. Please call (626) 765-3519 or email info@premier-academy.com.',
+    sending: 'Sending…',
+    subscribed: 'Thank you — you are subscribed.',
+    sent: 'Thank you. We have received your message and will be in touch shortly.',
+    failed: 'Something went wrong. Please call (626) 765-3519 or email info@premier-academy.com.',
+  };
+
   function setError(field, message) {
     var input = $('.input', field) || $('input', field);
     var slot = $('.field__error', field);
@@ -284,9 +308,9 @@
       var value = (input.value || '').trim();
       var label = (($('label', field) || {}).textContent || 'This field').replace('*', '').trim();
 
-      if (input.required && !value) ok = setError(field, label + ' is required.') && ok;
-      else if (value && input.type === 'email' && !EMAIL.test(value)) ok = setError(field, 'Enter a valid email address.') && ok;
-      else if (value && input.type === 'tel' && value.replace(/[^\d]/g, '').length < 7) ok = setError(field, 'Enter a valid phone number.') && ok;
+      if (input.required && !value) ok = setError(field, MSG.required(label)) && ok;
+      else if (value && input.type === 'email' && !EMAIL.test(value)) ok = setError(field, MSG.email) && ok;
+      else if (value && input.type === 'tel' && value.replace(/[^\d]/g, '').length < 7) ok = setError(field, MSG.phone) && ok;
       else setError(field, '');
     });
     return ok;
@@ -311,12 +335,12 @@
       var email = form.querySelector('input[type="email"]');
       if (!form.querySelector('.field') && email) {
         if (!EMAIL.test((email.value || '').trim())) {
-          if (status) { status.textContent = 'Please enter a valid email address.'; status.className = 'form__status is-error'; }
+          if (status) { status.textContent = MSG.email; status.className = 'form__status is-error'; }
           email.focus();
           return;
         }
       } else if (!validate(form)) {
-        if (status) { status.textContent = 'Please correct the highlighted fields.'; status.className = 'form__status is-error'; }
+        if (status) { status.textContent = MSG.fixFields; status.className = 'form__status is-error'; }
         var firstBad = form.querySelector('[aria-invalid="true"]');
         if (firstBad) firstBad.focus();
         return;
@@ -325,33 +349,41 @@
       var action = form.getAttribute('action') || '';
       if (/YOUR_(FORM|NEWSLETTER)_ID/.test(action)) {
         if (status) {
-          status.textContent = 'Form backend is not configured yet — set the endpoint in build/site.js and rebuild.';
+          status.textContent = MSG.notConfigured;
           status.className = 'form__status is-error';
         }
         return;
       }
 
-      if (submit) { submit.disabled = true; submit.dataset.label = submit.textContent; submit.textContent = 'Sending…'; }
+      if (submit) { submit.disabled = true; submit.dataset.label = submit.textContent; submit.textContent = MSG.sending; }
       if (status) { status.textContent = ''; status.className = 'form__status'; }
+
+      // Sent as JSON to FormSubmit (formsubmit.co), which emails each
+      // submission to the address in the endpoint URL. It answers 200 even
+      // when it refuses a submission, so the body's `success` flag decides.
+      var data = {};
+      new FormData(form).forEach(function (value, key) { data[key] = value; });
 
       fetch(action, {
         method: 'POST',
-        body: new FormData(form),
-        headers: { Accept: 'application/json' },
+        body: JSON.stringify(data),
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       })
         .then(function (res) {
           if (!res.ok) throw new Error('Request failed');
+          return res.json().catch(function () { return {}; });
+        })
+        .then(function (body) {
+          if (body && String(body.success) === 'false') throw new Error(body.message || 'Rejected');
           form.reset();
           if (status) {
-            status.textContent = form.dataset.form === 'newsletter'
-              ? 'Thank you — you are subscribed.'
-              : 'Thank you. We have received your message and will be in touch shortly.';
+            status.textContent = form.dataset.form === 'newsletter' ? MSG.subscribed : MSG.sent;
             status.className = 'form__status is-success';
           }
         })
         .catch(function () {
           if (status) {
-            status.textContent = 'Something went wrong. Please call (626) 765-3519 or email info@premier-academy.com.';
+            status.textContent = MSG.failed;
             status.className = 'form__status is-error';
           }
         })

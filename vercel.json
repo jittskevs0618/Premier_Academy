@@ -146,12 +146,17 @@
     },
     {
       "source": "/payment-options/",
-      "destination": "/services/payment-options.html",
+      "destination": "/contact/",
       "permanent": true
     },
     {
       "source": "/contact-us/payment-options/",
-      "destination": "/services/payment-options.html",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/services/payment-options.html",
+      "destination": "/contact/",
       "permanent": true
     },
     {
@@ -321,12 +326,17 @@
     },
     {
       "source": "/zh/payment-options/",
-      "destination": "/zh/services/payment-options.html",
+      "destination": "/zh/contact/",
       "permanent": true
     },
     {
       "source": "/zh/contact-us/payment-options/",
-      "destination": "/zh/services/payment-options.html",
+      "destination": "/zh/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/services/payment-options.html",
+      "destination": "/zh/contact/",
       "permanent": true
     },
     {

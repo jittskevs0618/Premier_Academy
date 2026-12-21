@@ -27,8 +27,9 @@
 /esl-eld-toefl/                       /private-tutoring/  301
 /summer-winter-programs/              /services/summer-winter-programs.html  301
 /homework-assistance/                 /services/homework-assistance.html  301
-/payment-options/                     /services/payment-options.html  301
-/contact-us/payment-options/          /services/payment-options.html  301
+/payment-options/                     /contact/  301
+/contact-us/payment-options/          /contact/  301
+/services/payment-options.html        /contact/  301
 /our-partners/                        /partners/  301
 /contact-us/                          /contact/  301
 /privacy-policy/                      /privacy-policy.html  301
@@ -62,8 +63,9 @@
 /zh/esl-eld-toefl/                    /zh/private-tutoring/  301
 /zh/summer-winter-programs/           /zh/services/summer-winter-programs.html  301
 /zh/homework-assistance/              /zh/services/homework-assistance.html  301
-/zh/payment-options/                  /zh/services/payment-options.html  301
-/zh/contact-us/payment-options/       /zh/services/payment-options.html  301
+/zh/payment-options/                  /zh/contact/  301
+/zh/contact-us/payment-options/       /zh/contact/  301
+/zh/services/payment-options.html     /zh/contact/  301
 /zh/our-partners/                     /zh/partners/  301
 /zh/contact-us/                       /zh/contact/  301
 /zh/privacy-policy/                   /zh/privacy-policy.html  301

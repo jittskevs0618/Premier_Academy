@@ -43,7 +43,6 @@ const nav = [
       { label: 'Study Abroad (LIUXUE)', url: '/services/study-abroad.html' },
       { label: 'Summer/Winter Programs', url: '/services/summer-winter-programs.html' },
       { label: 'Homework Assistance', url: '/services/homework-assistance.html' },
-      { label: 'Payment Options', url: '/services/payment-options.html' },
     ],
   },
   { label: 'Partners', url: '/partners/' },

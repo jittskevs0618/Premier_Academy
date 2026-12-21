@@ -117,7 +117,7 @@ function header(current, depth) {
       <a class="topbar__link" href="${site.phoneHref}">${icons.phone({ size: 16 })}<span>${site.phone}</span></a>
       <a class="topbar__link topbar__link--hide-sm" href="mailto:${site.email}">${icons.mail({ size: 16 })}<span>${site.email}</span></a>
       <span class="topbar__spacer"></span>
-      <span class="topbar__link topbar__link--hide-sm">${icons.clock({ size: 16 })}<span>Mon–Fri 10AM–7PM · Sat 10AM–5PM</span></span>
+      <span class="topbar__link topbar__link--hide-sm">${icons.clock({ size: 16 })}<span>Mon–Fri 11AM–7PM</span></span>
       ${langSwitch('topbar', current, depth)}
     </div>
   </div>
